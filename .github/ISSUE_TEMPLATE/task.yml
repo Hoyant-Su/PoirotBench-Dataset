@@ -75,6 +75,13 @@ body:
     validations:
       required: true
   - type: textarea
+    id: agent_trial
+    attributes:
+      label: Agent trial
+      description: Run at least one complete case with any coding agent, following the [trial guide](https://github.com/THUAIS-Lab/PoirotBench-Dataset/blob/main/CONTRIBUTING.md#try-it-with-a-coding-agent-first). List the agent, model, effort setting, date, number of runs, every score and what the agent could access. Say where to find the prompt and raw answers. Low scores are welcome. If you can't run an agent, say so here.
+    validations:
+      required: false
+  - type: textarea
     id: sources
     attributes:
       label: Sources, rights and privacy

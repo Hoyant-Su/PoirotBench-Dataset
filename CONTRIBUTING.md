@@ -19,7 +19,16 @@ What can an agent infer from the clues alone? How would you check the answer ind
 3. **A score someone else can reproduce.** As the task author, supply the scoring script, dependencies and a command to reproduce the example scores. One script can cover all cases in a task. When human judgment is needed, provide a worksheet with observable criteria and have the script aggregate the recorded decisions. Define tolerances, partial credit, handling of missing responses, case weights and a conversion to 0–100. Include worked examples. Use the [scoring guide](SCORING.md) for aggregation.
 4. **Permission and privacy.** Describe who produced every input and reference, the license or permission covering public reuse and redistribution, and any transformations. Check faces, voices, screens, names, locations, metadata and extra tracks. Remove identifiers and recheck that the sanitized clues still work. Keep evidence of permission privately.
 
-A model failure can be useful evidence of difficulty. A submission does not need a run on each of our four configurations.
+## Try it with a coding agent first
+
+Before submitting a complete task, run at least one complete case with any agent you have, such as Claude Code, Codex, GLM or Kimi. One run is enough. Low scores are welcome, since a model failure can be useful evidence of difficulty. You do not need a run on each of our four configurations. If you can't run an agent, tell us and we can help.
+
+- **Start clean.** Use a new session and a new folder for every case and every model. Include only the prompt and its input files, with neutral filenames. Keep answers, grading files, other cases and earlier outputs where the agent can't read them.
+- **Set the limits.** Local code and tools are fine unless the task prompt says otherwise. Web search, looking up the source and calling other models are not. Turn off network access for the agent's tools if you can. Otherwise, state the rule in the prompt and check the log afterwards.
+- **Don't help.** Give no hints or feedback during the run, and score one final answer. If you had to ask the agent to wrap up, say so.
+- **Report what happened.** List the agent, model, effort setting, date, number of runs and every score, including timeouts and missing answers. Keep the exact prompt and raw final answers with the evidence in the case's `ground_truth` folder. If a run saw anything it shouldn't have, label it and don't count it as a blind result.
+
+If possible, also report what a trivial answer scores, such as a constant guess or a run with the prompt only. This shows how much of the score comes from the clues.
 
 ## Submit a task by pull request
 

@@ -15,6 +15,17 @@
 - Grading command, dependencies, expected full, zero and applicable partial scores, and conversion to 0–100
 - Sources, permission to redistribute and privacy checks
 
+## Agent trial
+
+<!-- One run on one complete case is enough. Low scores are welcome. If you can't run an agent, say so here. -->
+<!-- How to set it up: https://github.com/THUAIS-Lab/PoirotBench-Dataset/blob/main/CONTRIBUTING.md#try-it-with-a-coding-agent-first -->
+
+- Agent, model, effort setting and date
+- Cases, number of runs and every score, including timeouts and missing answers
+- What the agent could access, including network access, and any help it received
+- Where to find the exact prompt and raw final answers
+- Score of a trivial answer, if you have one
+
 Keep answer values in the designated files. Never post private links, identifying data or consent records.
 
 ## Contributor checks
